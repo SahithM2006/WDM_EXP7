@@ -1,6 +1,6 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
-### Name: RAGAVAN M
-### Reg. No: 212224230216
+### Name: Sahith M
+### Reg. No: 212224230236
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
